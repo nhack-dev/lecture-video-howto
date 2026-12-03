@@ -1,0 +1,6 @@
+node_modules/
+out/
+public/audio/*
+public/slides/*
+!public/audio/.gitkeep
+!public/slides/.gitkeep
